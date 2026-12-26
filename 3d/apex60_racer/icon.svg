@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#110d28"/>
+      <stop offset="65%" stop-color="#2a1647"/>
+      <stop offset="100%" stop-color="#ff6b3d"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c3a54"/>
+      <stop offset="100%" stop-color="#1c1b29"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="url(#bg)"/>
+  <circle cx="64" cy="54" r="24" fill="#ffb84d" opacity="0.92"/>
+  <polygon points="42,74 86,74 122,128 6,128" fill="url(#road)"/>
+  <polygon points="36,74 44,74 12,128 0,128" fill="#ff3b4f"/>
+  <polygon points="84,74 92,74 128,128 116,128" fill="#ff3b4f"/>
+  <polygon points="62,78 66,78 68,94 60,94" fill="#00e5ff"/>
+  <polygon points="60,101 68,101 71,122 57,122" fill="#00e5ff"/>
+  <polygon points="46,72 82,72 74,56 54,56" fill="#ff6b3d"/>
+  <polygon points="52,58 76,58 72,49 56,49" fill="#00e5ff"/>
+  <rect x="44" y="70" width="40" height="8" rx="2" fill="#181822"/>
+  <rect x="48" y="72" width="9" height="4" rx="1" fill="#ff3355"/>
+  <rect x="71" y="72" width="9" height="4" rx="1" fill="#ff3355"/>
+</svg>
